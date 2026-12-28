@@ -1,4 +1,6 @@
-﻿
+﻿## Live Demo
+
+[Launch PathFinder AI]([YOUR_LIVE_APP_URL](https://pathfinder-ai-jeshu.streamlit.app/))
 # PathFinder AI
 
 An interactive artificial intelligence pathfinding visualizer that implements and compares classical search algorithms using Python and Streamlit.
