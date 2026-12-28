@@ -101,3 +101,15 @@ BCA | Aspiring AI Engineer
 
 GitHub: https://github.com/thisisjeshu
 
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Pathfinding Visualization
+![Pathfinding](screenshots/pathfinding.png)
+
+### Algorithm Comparison
+![Comparison](screenshots/comparison.png)
+
