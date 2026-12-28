@@ -113,3 +113,15 @@ GitHub: https://github.com/thisisjeshu
 ### Algorithm Comparison
 ![Comparison](screenshots/comparison.png)
 
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Pathfinding Visualization
+![Pathfinding](screenshots/pathfinding.png)
+
+### Algorithm Performance Comparison
+![Comparison](screenshots/comparison.png)
+
